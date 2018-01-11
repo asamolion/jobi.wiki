@@ -15,9 +15,11 @@ After installing the prerequisite software, [clone](https://www.atlassian.com/gi
 ```
 $ git clone https://github.com/asamolion/jobi
 ```
-Navigate to the frontend folder
+Navigate to the jobi folder and checkout branch to `react-frontend`. This branch contains all the code for React.
 ```
-$ cd jobi/frontend
+$ cd jobi
+$ git checkout react-frontend
+$ cd frontend
 ```
 Run npm install 
 ```
